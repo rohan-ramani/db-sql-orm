@@ -6,3 +6,6 @@ requires 'LWP::UserAgent', '>= 6.0';
 requires 'JSON', '>= 4.0';
 requires 'HTTP::Request', '>= 6.0';
 requires 'Mojolicious::Lite', '>= 9.0';
+requires 'DBIx::Class', '>= 0.082842';
+requires 'DBIx::Class::Schema::Loader', '>= 0.07049';
+requires 'DBIx::Class::Helper::Row::ToJSON', '>= 2.034025';
